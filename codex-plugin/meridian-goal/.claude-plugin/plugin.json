@@ -1,0 +1,11 @@
+{
+  "name": "meridian-goal",
+  "version": "0.1.0",
+  "description": "Meridian executor /goal skill: claim and finish pending sprint items, with the step-0 check on pasted handoffs.",
+  "author": {
+    "name": "Meridian"
+  },
+  "homepage": "https://usemeridian.us",
+  "repository": "https://github.com/meridianmcp/meridian-plugins",
+  "keywords": ["meridian", "goal", "sprint"]
+}
